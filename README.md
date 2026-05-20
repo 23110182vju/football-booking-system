@@ -10,8 +10,8 @@ Các bước
 
 1. Clone repository
 ```
-git clone <REPO_URL>
-cd <repo-folder>
+git clone https://github.com/23110182vju/football-booking-system.git
+cd football-booking-system
 ```
 
 2. Tạo virtual environment và kích hoạt
@@ -40,7 +40,5 @@ python manage.py createsuperuser
 python manage.py runserver
 ```
 
-Ghi chú
-- Thay `<REPO_URL>` bằng đường dẫn Git repository thực tế.
-- Nếu repository đã kèm `db.sqlite3` và bạn muốn dùng database đó, có thể bỏ qua bước migrate.
-- Để thoát virtualenv: `deactivate`.
+tk mk admin: admin123 - 12345678 (đang để cả role owner)
+tk test (khách hàng): 123 - 123
